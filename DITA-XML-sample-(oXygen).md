@@ -37,7 +37,7 @@ The document showcases different skills I have in DITA documentation, including:
   - changing the colours in css to match Twitch.tv (and the document's images)
 - writing clearly and concisely
 
-I am also adding a simple table screenshot from another project to show I can do them.
+I am also adding a simple table screenshot from another project, since this project did not call for any in particular.
 
 ## What challenges did I face?
 Documentation: Producing all the content and images (process and screenshots) except for the details on Twitch Affiliate, which were taken from Twitch's website. The written content is very to-the-point and limited at times, but perhaps this amount is good for portfolio purposes.
