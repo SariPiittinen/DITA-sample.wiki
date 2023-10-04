@@ -47,7 +47,7 @@ Deliverable: There was one colour I wanted to locate and replace in the css, but
 Basically, the project is not perfect, but still shows my independent work.
 
 # DITA XML on oXygen XML Author
-This video is a recording of oXygen XML Author showing the project's different pages.
+This video is a recording of oXygen XML Author showing the project's different pages. Video length: 30 seconds
 
 The video has no audio. To see more details, please pause the video and watch in full screen.
 
@@ -68,7 +68,7 @@ No tags:
 ![](https://github.com/SariPiittinen/DITA-sample/blob/main/courses%20taught%202.png?raw=true)
 
 # Deliverable
-This video is a recording of the deliverable based on the streaming guide project.
+This video is a recording of the deliverable based on the streaming guide project. Video length: 48 seconds
 
 The video has no audio. To see more details, please pause the video and watch in full screen.
 
