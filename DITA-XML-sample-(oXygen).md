@@ -60,7 +60,11 @@ Here is a table example from another project.
 
 With full tags and attributes:
 
+![](https://github.com/SariPiittinen/DITA-sample/blob/main/courses%20taught.png?raw=true)
+
 No tags:
+
+![](https://github.com/SariPiittinen/DITA-sample/blob/main/courses%20taught%202.png?raw=true)
 
 # Deliverable
 This video is a recording of the deliverable based on the streaming guide project.
