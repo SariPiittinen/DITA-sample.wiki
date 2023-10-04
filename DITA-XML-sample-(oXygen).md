@@ -8,6 +8,7 @@ Welcome to my DITA XML writing sample!
    - [What challenges did I face?](#What-challenges-did-I-face)
 2. [DITA XML on oXygen XML Author](#DITA-XML-on-oXygen-XML-Author)
 3. [Deliverable](#Deliverable)
+4. [Summary](#Summary)
 
 # Introduction
 ## What are the goals of the document?
@@ -19,7 +20,7 @@ By using profiling, the same DITA XML project can be used to produce two differe
 
 The example deliverable is for the latter, since that version includes more information.
 
-It should be noted that this document isn't necessarily written "for Twitch", since it also suggests the use of other support software. Therefore it is not fully similar to documentation that I would write for a specific company, sticking only to their product information.
+It should be noted that this document is not necessarily written "for Twitch", since it also suggests the use of additional software. Therefore, it is not fully similar to documentation that I would write for a specific company, including only their product information.
 
 ## Why this document?
 The document showcases different skills I have in DITA documentation, including:
@@ -36,7 +37,7 @@ The document showcases different skills I have in DITA documentation, including:
   - changing the colours in css to match Twitch.tv (and the document's images)
 - writing clearly and concisely
 
-I am also adding a table screenshot from another project to show I can do them.
+I am also adding a simple table screenshot from another project to show I can do them.
 
 ## What challenges did I face?
 Documentation: Producing all the content and images (process and screenshots) except for the details on Twitch Affiliate, which were taken from Twitch's website. The written content is very to-the-point and limited at times, but perhaps this amount is good for portfolio purposes.
@@ -56,7 +57,7 @@ The video has no audio. To see more details, please pause the video and watch in
 </a>
 </div>
 
-Here is a table example from another project.
+Here is a simple table example from another project.
 
 With full tags and attributes:
 
@@ -76,3 +77,6 @@ The video has no audio. To see more details, please pause the video and watch in
 <img src="https://img.youtube.com/vi/v6MscfQz1b0/0.jpg" style="width:100%;">
 </a>
 </div>
+
+# Summary
+This wiki page has included a sample of my skills in DITA XML and specifically oXygen XML Author. Thank you for your time and attention!
