@@ -12,7 +12,7 @@ Welcome to my DITA XML writing sample!
 
 # Introduction
 ## What are the goals of the document?
-The document is a guide to new streamers on Twitch. It introduces different aspects to consider when starting up a new stream and channel. 
+_Streaming on Twitch - A beginner's guide_ is a guide to new streamers on Twitch. It introduces different aspects to consider when starting up a new stream and channel. 
 
 By using profiling, the same DITA XML project can be used to produce two different guides: 
  - a guide for those aiming to stream simply as a hobby, 
