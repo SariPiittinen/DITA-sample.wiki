@@ -39,12 +39,36 @@ The document showcases different skills I have in DITA documentation, including:
 I am also adding a table screenshot from another project to show I can do them.
 
 ## What challenges did I face?
-Documentation: Producing all the content and images (process and screenshots) except for the details on Twitch Affiliate, which were taken from Twitch's website
+Documentation: Producing all the content and images (process and screenshots) except for the details on Twitch Affiliate, which were taken from Twitch's website. The written content is very to-the-point and limited at times, but perhaps this amount is good for portfolio purposes.
 
-Deliverable: There was one colour I was not able to locate and replace in the css (the white navigation bar on the right on pages with subheadings).
+Deliverable: There was one colour I wanted to locate and replace in the css, but could not (the white navigation bar on the right on pages with subheadings). I also was not able to change the placement of the images on the OBS Studio page at this time.
+
+Basically, the project is not perfect, but still shows my independent work.
 
 # DITA XML on oXygen XML Author
+This video is a recording of oXygen XML Author showing the project's different pages.
 
+The video has no audio. To see more details, please pause the video and watch in full screen.
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=dSPYBv1HHEE">
+<img src="https://img.youtube.com/vi/dSPYBv1HHEE/0.jpg" style="width:100%;">
+</a>
+</div>
+
+Here is a table example from another project.
+
+With full tags and attributes:
+
+No tags:
 
 # Deliverable
+This video is a recording of the deliverable based on the streaming guide project.
+
+The video has no audio. To see more details, please pause the video and watch in full screen.
+
+<div align="left">
+<a href="https://www.youtube.com/watch?v=v6MscfQz1b0">
+<img src="https://img.youtube.com/vi/v6MscfQz1b0/0.jpg" style="width:100%;">
+</a>
+</div>
