@@ -8,7 +8,7 @@ Welcome to my DITA XML writing sample!
    - [What challenges did I face?](#What-challenges-did-I-face)
 2. [DITA XML on oXygen XML Author](#DITA-XML-on-oXygen-XML-Author)
 3. [Deliverable](#Deliverable)
-   - HTML version(#HTML-version)
+   - WebHelp version(#WebHelp-version)
    - PDF version (#PDF-version)
 4. [Summary](#Summary)
 
@@ -71,7 +71,7 @@ No tags:
 
 # Deliverable
 
-## HTML version
+## WebHelp version
 
 This video is a recording of the deliverable based on the streaming guide project. Video length: 48 seconds
 
