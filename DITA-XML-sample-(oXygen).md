@@ -8,6 +8,8 @@ Welcome to my DITA XML writing sample!
    - [What challenges did I face?](#What-challenges-did-I-face)
 2. [DITA XML on oXygen XML Author](#DITA-XML-on-oXygen-XML-Author)
 3. [Deliverable](#Deliverable)
+   - HTML version(#HTML-version)
+   - PDF version (#PDF-version)
 4. [Summary](#Summary)
 
 # Introduction
@@ -68,6 +70,9 @@ No tags:
 ![](https://github.com/SariPiittinen/DITA-sample/blob/main/courses%20taught%202.png?raw=true)
 
 # Deliverable
+
+## HTML version
+
 This video is a recording of the deliverable based on the streaming guide project. Video length: 48 seconds
 
 The video has no audio. To see more details, please pause the video and watch in full screen.
@@ -77,6 +82,12 @@ The video has no audio. To see more details, please pause the video and watch in
 <img src="https://img.youtube.com/vi/v6MscfQz1b0/0.jpg" style="width:100%;">
 </a>
 </div>
+
+## PDF version
+
+This version is uploaded here for easier readability of the text. The appearance has not been customized like the HTML version.
+
+https://docs.google.com/viewer?url=https://github.com/SariPiittinen/DITA-sample/blob/70337d414dd753cac341350c261e4747eec7679b/streaming_on_twitch_a_beginner_s_guide.pdf
 
 # Summary
 This wiki page has included a sample of my skills in DITA XML and specifically oXygen XML Author. Thank you for your time and attention!
