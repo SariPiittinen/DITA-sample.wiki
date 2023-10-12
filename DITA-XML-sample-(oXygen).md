@@ -8,8 +8,8 @@ Welcome to my DITA XML writing sample!
    - [What challenges did I face?](#What-challenges-did-I-face)
 2. [DITA XML on oXygen XML Author](#DITA-XML-on-oXygen-XML-Author)
 3. [Deliverable](#Deliverable)
-   - WebHelp version(#WebHelp-version)
-   - PDF version (#PDF-version)
+   - [WebHelp version](#WebHelp-version)
+   - [PDF version](#PDF-version)
 4. [Summary](#Summary)
 
 # Introduction
