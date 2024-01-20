@@ -6,7 +6,7 @@ Welcome to my DITA XML writing sample!
    - [What are the goals of the document?](#What-are-the-goals-of-the-document)
    - [Why this document?](#Why-this-document)
    - [What challenges did I face?](#What-challenges-did-I-face)
-2. [DITA XML on oXygen XML Author](#DITA-XML-on-oXygen-XML-Author)
+2. [DITA XML on Oxygen XML Author](#DITA-XML-on-Oxygen-XML-Author)
 3. [Deliverable](#Deliverable)
    - [WebHelp version](#WebHelp-version)
    - [PDF version](#PDF-version)
@@ -48,8 +48,8 @@ Deliverable: There was one colour I wanted to locate and replace in the css, but
 
 Basically, the project is not perfect, but still shows my independent work.
 
-# DITA XML on oXygen XML Author
-This video is a recording of oXygen XML Author showing the project's different pages. Video length: 30 seconds
+# DITA XML on Oxygen XML Author
+This video is a recording of Oxygen XML Author showing the project's different pages. Video length: 30 seconds
 
 The video has no audio. To see more details, please pause the video and watch in full screen.
 
