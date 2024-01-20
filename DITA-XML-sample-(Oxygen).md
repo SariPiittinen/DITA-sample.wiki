@@ -90,4 +90,4 @@ This version is uploaded here for easier readability of the text. The appearance
 [Click here to open the PDF](https://github.com/SariPiittinen/DITA-sample/blob/70337d414dd753cac341350c261e4747eec7679b/streaming_on_twitch_a_beginner_s_guide.pdf).
 
 # Summary
-This wiki page has included a sample of my skills in DITA XML and specifically oXygen XML Author. Thank you for your time and attention!
+This wiki page has included a sample of my skills in DITA XML and specifically Oxygen XML Author. Thank you for your time and attention!
